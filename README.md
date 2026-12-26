@@ -19,8 +19,8 @@
 
 | 项目 | 一句话 | 结果 |
 |---|---|---|
-| [name-that-llm 基线 + 迭代拆解](https://github.com/k1ngW/ntl-own-baseline) | 零依赖基线量出「换证据源」的收益空间（0.30→0.73），并把公开区 29 步方案拆到常量级 | 自建 **0.2993**；复现 **0.775**（top 5.8%，11573 队） |
-| [量子电路编译](https://github.com/k1ngW/kaoyan-kaggle-projects/tree/master/kaggle_series/qcc_quantum) | 官方 verifier 下按子任务择优合并两版公开方案 | **33.94667**（top 15.2%，5664 队） |
+| [name-that-llm 基线 + 迭代拆解](https://github.com/k1ngW/ntl-own-baseline) | 零依赖基线量出「换证据源」的收益空间（0.30→0.73），并把公开区 29 步方案拆到常量级 | 自建 **0.2993**；复现 **0.775**（top 7.0%，11638 队） |
+| [量子电路编译](https://github.com/k1ngW/kaoyan-kaggle-projects/tree/master/kaggle_series/qcc_quantum) | 官方 verifier 下按子任务择优合并两版公开方案 | **33.96825**（top 7.9%，5729 队） |
 | [Kaggle 竞赛集](https://github.com/k1ngW/kaoyan-kaggle-projects) | S6E6 / S6E7 / name-that-llm / 量子电路 | S6E6 **Top 8.34%** |
 | A 股 ST 预警（整理中） | 财务与非财务特征；2×4 非对称交互因子实验 | 2027-01 上线 |
 
@@ -29,7 +29,7 @@
 ## 三个数字
 
 - **0.2993** —— 零外部依赖的 char TF-IDF 基线（分组 CV）
-- **0.775** —— 复现公开方案达到的 LB（11573 队，top 5.8%）
+- **0.775** —— 复现公开方案达到的 LB（11638 队，top 7.0%）
 - **+0.003 / +0.001** —— 公开区「加证据通道」与「调权重」各自的量级；后者在噪声内（同码重跑 ±0.002）
 
 ## 找到了什么
